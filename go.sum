@@ -1,5 +1,5 @@
-email-validation.org/go/emailvalidation v1.2.0 h1:+JCYPuRfZ+k09eVqxd5/0Fb2IkT3h1fw9pSoTko1R54=
-email-validation.org/go/emailvalidation v1.2.0/go.mod h1:/ZvW5Yb4Snm3rTDcwARAmC/5aVw7NMJalfhGanVuOmc=
+email-validation.org/go/emailvalidation v1.3.1 h1:ajwhth6BmTruLRHhb1f4Bqbg0b5F9mSHMQefmHvEbrk=
+email-validation.org/go/emailvalidation v1.3.1/go.mod h1:/ZvW5Yb4Snm3rTDcwARAmC/5aVw7NMJalfhGanVuOmc=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/labstack/echo/v5 v5.4.7 h1:u9lyNe8jeR2foESc3l+Pct6kN68WzU9LWCc6bCA96oo=

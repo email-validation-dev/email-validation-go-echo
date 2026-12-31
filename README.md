@@ -9,7 +9,7 @@ down, out of credits or rate limited, the request goes on** (fail open), and the
 
 Go 1.25 or later (Echo v5's own minimum), Echo v5 (v5.4.7 or later: `go.mod` asks for v5.4.7; Echo v4 is not
 supported: v5 changed `echo.Context` to a struct). The API calls go through our Go SDK
-(`email-validation.org/go/emailvalidation` v1.2.0). Not yet tried in a real production app.
+(`email-validation.org/go/emailvalidation` v1.3.1). Not yet tried in a real production app.
 
 **Have an Echo v5 older than v5.4.7? Update it: `go get github.com/labstack/echo/v5@v5.4.7`.** Older versions have
 [published weaknesses](https://github.com/labstack/echo/security/advisories) of high severity, in Echo itself and not in
